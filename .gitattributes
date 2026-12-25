@@ -1,0 +1,3 @@
+# as bibliotecas do PG4UW usam CRLF: nao converter
+*.lib -text
+*.pdf binary

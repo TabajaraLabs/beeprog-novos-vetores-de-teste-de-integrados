@@ -1,0 +1,27 @@
+; Conferencia do proprio testador, com o soquete vazio
+; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+; Testado num BeeProg+ em 25/12/2026
+name          = tab_cal_v102.lib
+type          = vector
+vcc           = 5000 mV
+icc           = 20 mA
+compatibility = TTL
+
+; Caracterizacao do proprio BeeProg+. RODAR COM O SOQUETE VAZIO.
+.VAZIO_Z 14 ; esperado: PASS (nada ligado = flutuando)
+ZZZZZZGZZZZZZV
+
+.VAZIO_L 14 ; esperado: FAIL (pull-up tem que aparecer como H)
+LLLLLLGLLLLLLV
+
+.VAZIO_H 14 ; esperado: FAIL (pull-down tem que aparecer como L)
+HHHHHHGHHHHHHV
+
+.R_GND_Z 14 ; resistor de 1k entre pinos 1 e 7. FAIL = distingue L de Z; PASS = Z nao enxerga L
+ZXXXXXGXXXXXXV
+
+.NIVEIS 8 ; em SINGLE STEP, medir: pino 1 = nivel '1', 2 = nivel '0', 3 = pull-down, 8 = VCC
+10XXXXGV
+
+.NIVEL_PULLUP 8 ; em SINGLE STEP, medir o pino 3 = pull-up
+10LXXXGV

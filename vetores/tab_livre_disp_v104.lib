@@ -1,0 +1,25 @@
+; Displays de 7 segmentos (LED)
+; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
+; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
+name          = tab_livre_disp_v104.lib
+type          = vector
+vcc           = 5000 mV
+icc           = 50 mA
+compatibility = CMOS
+
+.DISP7_ANODO 10 ; display de 7 segmentos, anodo comum: e d com c dp / b a com f g
+HH1HHHHHHH ; comum em 3: todos os segmentos conduzem
+HHHHHHH1HH ; comum em 8
+
+.DISP7_CATODO 10 ; display de 7 segmentos, catodo comum: e d com c dp / b a com f g
+XXHXXX1HXX ; segmento a
+XXHXX1XHXX ; segmento b
+XXH1XXXHXX ; segmento c
+X1HXXXXHXX ; segmento d
+1XHXXXXHXX ; segmento e
+XXHXXXXH1X ; segmento f
+XXHXXXXHX1 ; segmento g
+XXHX1XXHXX ; segmento dp
+

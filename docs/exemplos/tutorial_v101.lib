@@ -1,0 +1,43 @@
+; Exemplos do tutorial
+; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+name          = tutorial_v101.lib
+type          = vector
+vcc           = 5000 mV
+icc           = 100 mA
+compatibility = TTL
+
+.EX1_7400 14 ; 4 portas NAND
+00H00HGH00H00V ; 0,0 -> alto
+01H01HGH01H01V
+10H10HGH10H10V
+11L11LGL11L11V ; 1,1 -> baixo
+11L00HGH00H00V ; so a porta 1 em baixo
+00H11LGH00H00V ; so a 2
+00H00HGL11H00V ; so a 3
+00H00HGH00L11V ; so a 4
+
+.EX2_7474 14 ; 2 flip-flops D
+0001LHGHL1000V ; /CLR = 0: comeca conhecido, Q = 0
+1101LHGHL1011V ; D = 1 sem clock: nada muda
+11C1HLGLH1C11V ; pulso no clock: Q = 1
+1001HLGLH1001V ; D = 0 sem clock: Q continua 1
+10C1LHGHL1C01V ; pulso: Q = 0
+1000HLGLH0001V ; /PR = 0: Q = 1
+1001HLGLH1001V ; solta /PR: continua 1
+
+.EX3_74245 20 ; transceptor de 3 estados
+1ZZZZZZZZGZZZZZZZZ1V ; /OE = 1: os dois lados soltos
+110101010GLHLHLHLH0V ; DIR = 1: A -> B
+101010101GHLHLHLHL0V ; dados trocados
+1ZZZZZZZZGZZZZZZZZ1V ; solta tudo antes de virar
+0ZZZZZZZZGZZZZZZZZ1V ; vira DIR com os dois lados soltos
+0LHLHLHLHG101010100V ; DIR = 0: B -> A
+0HLHLHLHLG010101010V
+
+.EX4_7406 14 ; 6 inversores de coletor aberto
+0Z0Z0ZGZ0Z0Z0V ; entrada 0: saida solta (Z), nao alta
+1L1L1LGL1L1L1V ; entrada 1: saida em baixo
+
+.EX5_LM339 14 ; comparador usado como logica
+LLV10101010GLL ; IN- maior que IN+: conduz
+ZZV01010101GZZ ; IN+ maior que IN-: solta
