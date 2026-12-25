@@ -1,6 +1,6 @@
-# Novos vetores de teste de integrados para o BeeProg+
+# Novos vetores de teste de integrados para o BeeProg+ e todos os programadores da Elnec
 
-Bibliotecas de vetores para testar CIs no gravador universal BeeProg+ (Elnec), de uma porta 7400 a uma CPU Z80. São de graça, abertas e feitas a partir de datasheets.
+Bibliotecas de vetores para testar CIs no BeeProg+ e em **todos os programadores da Elnec** que testam CIs por vetores, de uma porta 7400 a uma CPU Z80. O formato `.lib` é padrão: pertence ao PG4UW, o programa que atende a linha toda, e não a um aparelho. São de graça, abertas e feitas a partir de datasheets.
 
 **722 testes, 66.307 vetores**, um gerador automático e um [tutorial completo](docs/TUTORIAL.md) ([PDF](docs/TUTORIAL.pdf)) para escrever os seus.
 
@@ -13,6 +13,13 @@ Um presente de Natal da Tabajara Labs para a comunidade de retrocomputação e m
 1. Baixe o repositório (*Code → Download ZIP*).
 2. Copie os `.lib` da pasta `vetores` para a pasta do programa, normalmente `C:\Program Files (x86)\Elnec_sw\Programmer`.
 3. No PG4UW, abra o teste de CIs por vetores, escolha a biblioteca e o CI.
+
+## Em quais programadores funciona
+
+Em todo programador da Elnec que tenha o teste de CIs lógicos no PG4UW (*Device → IC test*): BeeProg, BeeProg+, BeeProg2, BeeProg2C, LabProg+, JetProg e parentes.
+
+- **Modelos só de memória**, como o MEMprog2, testam RAM estática, não CIs lógicos.
+- **Só o BeeProg+ foi experimentado aqui.** Tem outro modelo? Conte como foi numa *issue*.
 
 ## Bibliotecas
 

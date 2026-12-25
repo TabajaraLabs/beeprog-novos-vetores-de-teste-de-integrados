@@ -1,8 +1,8 @@
-# Testando CIs com vetores no BeeProg+: tutorial completo
+# Testando CIs com vetores no BeeProg+ e em todos os programadores da Elnec: tutorial completo
 
-Versão 1.01 – 25/12/2026 – Tabajara Labs
+Versão 1.02 – 25/12/2026 – Tabajara Labs
 
-O BeeProg+, da Elnec, é um gravador universal. Ele também testa CIs lógicos, a partir de um arquivo de texto que qualquer um pode escrever. Este tutorial vai do primeiro teste até uma CPU Z80 congelada no meio de um ciclo de barramento.
+O BeeProg+, da Elnec, é um gravador universal. Ele também testa CIs lógicos, a partir de um arquivo de texto que qualquer um pode escrever. **O formato é padrão e vale para todos os programadores da Elnec que testam CIs por vetores**, porque pertence ao programa PG4UW, e não ao aparelho. Este tutorial vai do primeiro teste até uma CPU Z80 congelada no meio de um ciclo de barramento.
 
 Não é preciso saber programar até o capítulo 12. É preciso saber ler a pinagem e a tabela de função de um datasheet.
 
@@ -12,7 +12,7 @@ Não é preciso saber programar até o capítulo 12. É preciso saber ler a pina
 - **Documentado:** está na ajuda do PG4UW ou no arquivo `exampl_e.lib`, da Elnec.
 - **Suposto:** parece razoável, mas falta conferir na bancada.
 
-Outros modelos da Elnec com teste por vetores usam o mesmo programa. Aqui só o BeeProg+ foi experimentado.
+O texto fala em BeeProg+ porque foi nele que medimos. Em outro modelo da Elnec o formato e os passos são os mesmos, mas as tensões medidas podem mudar: refaça o capítulo 3 no seu. Modelos só de memória, como o MEMprog2, não testam CIs lógicos.
 
 ## Sumário
 
