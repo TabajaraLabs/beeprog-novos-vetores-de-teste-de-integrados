@@ -1,6 +1,6 @@
 {
 "format": "tabajara-ic-vectors",
-"version": "1.04",
+"version": "1.05",
 "license": "CC BY 4.0",
 "author": "Tabajara Labs",
 "date": "2026-12-25",
@@ -3965,6 +3965,10 @@
 "faults_modeled": 34,
 "vectors": [
 {
+"v": "000V000XX0GXX0",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "000V010HL0GLH0"
 },
 {
@@ -5217,6 +5221,10 @@
 "faults_detected": 161,
 "faults_modeled": 162,
 "vectors": [
+{
+"v": "0000X0XGX0X0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0110Z0ZGZ0Z0000V"
 },
@@ -6664,6 +6672,10 @@
 "faults_modeled": 35,
 "vectors": [
 {
+"v": "0XX0XXG000000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0HL1LHG000001V"
 },
 {
@@ -7474,6 +7486,10 @@
 "faults_modeled": 36,
 "vectors": [
 {
+"v": "0000XXGXX0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0001HLGLH0000V"
 },
 {
@@ -7754,6 +7770,10 @@
 "faults_detected": 66,
 "faults_modeled": 66,
 "vectors": [
+{
+"v": "0000X0X0X0XG0000X0X0X0XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1010L0L0L0LG1110L0L0L0LV"
 },
@@ -11680,6 +11700,10 @@
 "faults_modeled": 39,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0100000G10LLLLLV"
 },
 {
@@ -11831,6 +11855,10 @@
 "faults_detected": 39,
 "faults_modeled": 39,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0100000G10LLLLLV"
 },
@@ -12759,6 +12787,10 @@
 "faults_modeled": 39,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1100001G01LLLLHV",
 "note": "carrega 0"
 },
@@ -12995,6 +13027,10 @@
 "faults_detected": 39,
 "faults_modeled": 39,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1100001G01LLLLHV",
 "note": "carrega 0"
@@ -13609,6 +13645,10 @@
 "faults_modeled": 42,
 "vectors": [
 {
+"v": "0X00X0XG0X0X00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1L10L0LG0L0L00LV"
 },
 {
@@ -13687,6 +13727,10 @@
 "faults_detected": 42,
 "faults_modeled": 42,
 "vectors": [
+{
+"v": "0XX00XXG0XX00XXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1LH10HLG0LH00HLV"
 },
@@ -14086,6 +14130,10 @@
 "faults_detected": 42,
 "faults_modeled": 42,
 "vectors": [
+{
+"v": "0000X0XGX0XX000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1000L0LGL0LH000V"
 },
@@ -15577,6 +15625,10 @@
 "faults_detected": 162,
 "faults_modeled": 162,
 "vectors": [
+{
+"v": "0000X0XGX0X0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0110Z0ZGZ0Z0000V"
 },
@@ -17129,6 +17181,10 @@
 "faults_modeled": 47,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1100000G01HLLLLV"
 },
 {
@@ -17810,6 +17866,10 @@
 "faults_detected": 162,
 "faults_modeled": 162,
 "vectors": [
+{
+"v": "0000X0XGX0X0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0110Z0ZGZ0Z0000V"
 },
@@ -21446,6 +21506,10 @@
 "faults_modeled": 58,
 "vectors": [
 {
+"v": "0X00XX00XG0X00XX00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1L00LL00LG0L10LL00LV"
 },
 {
@@ -22896,6 +22960,10 @@
 "faults_modeled": 162,
 "vectors": [
 {
+"v": "0000X0XGX0X0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0110Z0ZGZ0Z0000V"
 },
 {
@@ -24212,6 +24280,10 @@
 "faults_modeled": 162,
 "vectors": [
 {
+"v": "0000X0XGX0X0000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0110Z0ZGZ0Z0000V"
 },
 {
@@ -24854,6 +24926,10 @@
 "faults_detected": 78,
 "faults_modeled": 78,
 "vectors": [
+{
+"v": "000XXXXX0G00XXXXX00V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "000LLLLL0G01LLLLL00V"
 },
@@ -30047,6 +30123,10 @@
 "faults_detected": 54,
 "faults_modeled": 54,
 "vectors": [
+{
+"v": "0XX0000XXG0XX0000XXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0LH0000HLG1LH0000HLV"
 },
@@ -35407,6 +35487,10 @@
 "faults_modeled": 70,
 "vectors": [
 {
+"v": "XXXXXXXGX00000XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "XXXXXXXGL10000XV"
 },
 {
@@ -35540,6 +35624,10 @@
 "faults_detected": 70,
 "faults_modeled": 70,
 "vectors": [
+{
+"v": "XXXXXXXGX00000XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "XXXXXXXGL10000XV"
 },
@@ -41224,6 +41312,10 @@
 "faults_modeled": 39,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1100001G01LLLLHV",
 "note": "carrega 0"
 },
@@ -41400,6 +41492,10 @@
 "faults_detected": 39,
 "faults_modeled": 39,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1100001G01LLLLHV",
 "note": "carrega 0"
@@ -43440,6 +43536,10 @@
 "faults_modeled": 51,
 "vectors": [
 {
+"v": "000000000G0000XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "010000000G0010LLLLLV"
 },
 {
@@ -43914,6 +44014,10 @@
 "faults_detected": 51,
 "faults_modeled": 51,
 "vectors": [
+{
+"v": "000000000G0000XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "010000000G0010LLLLLV"
 },
@@ -44667,6 +44771,10 @@
 "faults_modeled": 51,
 "vectors": [
 {
+"v": "000000000G0000XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "110000100G0011LLLLHV"
 },
 {
@@ -44956,6 +45064,10 @@
 "faults_detected": 51,
 "faults_modeled": 51,
 "vectors": [
+{
+"v": "000000000G0000XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "110000100G0011LLLLHV"
 },
@@ -46306,6 +46418,10 @@
 "faults_detected": 81,
 "faults_modeled": 81,
 "vectors": [
+{
+"v": "00000000000G00XXXXXXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "00000010001G00LLLLLLLLLV"
 },
@@ -49589,6 +49705,10 @@
 "faults_modeled": 61,
 "vectors": [
 {
+"v": "00000000000GX0XXXXXXXX0V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "00000000001GH1LLLLLLLL1V"
 },
 {
@@ -49940,6 +50060,10 @@
 "faults_detected": 78,
 "faults_modeled": 78,
 "vectors": [
+{
+"v": "00000000000G00XXXXXXXX0V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "10000000010G00LLLLLLLL0V"
 },
@@ -50341,6 +50465,10 @@
 "faults_detected": 78,
 "faults_modeled": 78,
 "vectors": [
+{
+"v": "00000000000G00XXXXXXXX0V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "10001001011G00ZZZZLLLL0V"
 },
@@ -52006,6 +52134,10 @@
 "faults_detected": 58,
 "faults_modeled": 58,
 "vectors": [
+{
+"v": "0X00XX00XG0X00XX00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0L00LL00LG1L00LL00LV"
 },
@@ -69063,6 +69195,10 @@
 "faults_modeled": 45,
 "vectors": [
 {
+"v": "XXX0000GXXXX00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "LLH0100GHLLH00HV"
 },
 {
@@ -73215,6 +73351,10 @@
 "faults_modeled": 46,
 "vectors": [
 {
+"v": "00XXXX0G0000000V",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "11ZZZZ1G0000000V"
 },
 {
@@ -75470,6 +75610,10 @@
 "faults_modeled": 39,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0100000G10LLLLLV"
 },
 {
@@ -75635,6 +75779,10 @@
 "faults_detected": 39,
 "faults_modeled": 39,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0100000G10LLLLLV"
 },
@@ -75823,6 +75971,10 @@
 "faults_modeled": 42,
 "vectors": [
 {
+"v": "0X00X0XG0X0X00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1L00L0LG0L0L10LV"
 },
 {
@@ -75885,6 +76037,10 @@
 "faults_detected": 42,
 "faults_modeled": 42,
 "vectors": [
+{
+"v": "0XX00XXG0XX00XXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1LH00HLG0LH00HLV"
 },
@@ -83146,6 +83302,10 @@
 "faults_modeled": 39,
 "vectors": [
 {
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "0100000G10LLLLLV"
 },
 {
@@ -83296,6 +83456,10 @@
 "faults_detected": 39,
 "faults_modeled": 39,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0100000G10LLLLLV"
 },
@@ -83484,6 +83648,10 @@
 "faults_modeled": 42,
 "vectors": [
 {
+"v": "0X00X0XG0X0X00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1L00L0LG0L0L00LV"
 },
 {
@@ -83546,6 +83714,10 @@
 "faults_detected": 42,
 "faults_modeled": 42,
 "vectors": [
+{
+"v": "0XX00XXG0XX00XXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1LH00HLG0LH00HLV"
 },
@@ -83991,6 +84163,10 @@
 "faults_modeled": 47,
 "vectors": [
 {
+"v": "0000000G000XXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "1000000G001LLLLV"
 },
 {
@@ -84137,6 +84313,10 @@
 "faults_detected": 47,
 "faults_modeled": 47,
 "vectors": [
+{
+"v": "0000000G00XXXXXV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "1000000G11HLLLLV"
 },
@@ -84857,6 +85037,10 @@
 "faults_detected": 58,
 "faults_modeled": 58,
 "vectors": [
+{
+"v": "0X00XX00XG0X00XX00XV",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "0L00LL00LG1L00LL00LV"
 },
@@ -90381,6 +90565,10 @@
 "faults_modeled": 245,
 "vectors": [
 {
+"v": "GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ000ZZ00",
 "note": "reset"
 },
@@ -91705,6 +91893,10 @@
 "faults_detected": 244,
 "faults_modeled": 245,
 "vectors": [
+{
+"v": "GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ000ZZ00",
 "note": "reset"
@@ -140410,6 +140602,10 @@
 "faults_modeled": 245,
 "vectors": [
 {
+"v": "GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
+{
 "v": "GXXXXXXXXXXXXXXXX00V11010ZZZZZZZZ000ZZ00",
 "note": "reset"
 },
@@ -174927,6 +175123,10 @@
 "faults_detected": 244,
 "faults_modeled": 245,
 "vectors": [
+{
+"v": "GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0",
+"note": "todas as entradas em 0: ponto de partida conhecido"
+},
 {
 "v": "GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ000ZZ00",
 "note": "reset"

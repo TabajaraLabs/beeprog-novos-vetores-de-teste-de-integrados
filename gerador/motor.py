@@ -228,6 +228,24 @@ class Gera:
             if s.emite(melhor[1], ok=True) == 0: seco += 1
             else: seco = 0; foto = (len(s.l), clona(s.m), dict(s.p), dict(s.v), [(f, clona(m), dict(p)) for f, m, p in s.viva])
         k, s.m, s.p, s.v, s.viva = foto; del s.l[k:]; del s.com[k:]        # corta o rabo que nao pegou nada
+    # -- o testador nao garante o nivel dos pinos antes do 1o vetor: o teste nao pode depender dele (v1.05)
+    def zero(s):
+        v = ['X'] * s.c.n
+        for i in s.ent:
+            if i not in s.bi: v[i-1] = '0'
+        for i in s.c.g: v[i-1] = 'G'
+        for i in s.c.v: v[i-1] = 'V'
+        for i, x in getattr(s.c, 'fixo', {}).items(): v[i-1] = x
+        return ''.join(v)
+    def depende(s, vezes=12):
+        mod = s.c.mod
+        for t in range(vezes):
+            R = random.Random(t); m = mod(); p = {i: None if i in s.bi else (t if t < 2 else R.randint(0, 1)) for i in s.ent}; m.ant = dict(p); m.passo(p); m.ant = dict(p)
+            for l in s.l[:60]:
+                v = {i: l[i-1] if l[i-1] in '01CK' else '.' if i in s.bi else str(p[i]) for i in s.ent}
+                r = aplica(m, p, v, None, ('esq', 'dir', 'sorte')[t % 3], R)
+                if any(l[o-1] in 'LHZ' and r[o] != l[o-1] for o in mod.sai): return True
+        return False
     def faz(s):
         c = s.c
         if c.rot:
@@ -245,4 +263,6 @@ class Gera:
                     v = s.candidato()
                     if v != s.v and not s.corrida(v): s.emite(v, ok=True); break
         tot = len(s.fs); esc = [f for f, _, _ in s.viva]
+        if s.depende(): s.l.insert(0, s.zero()); s.com.insert(0, 'todas as entradas em 0: ponto de partida conhecido')
+        assert not s.depende(), (c.nome, 'depende do nivel dos pinos antes do 1o vetor')
         c.linhas = s.l; c.com = s.com; c.cob = (tot - len(esc), tot); c.esc = esc; return c

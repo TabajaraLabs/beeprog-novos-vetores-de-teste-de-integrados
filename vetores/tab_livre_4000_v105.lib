@@ -1,9 +1,9 @@
 ; Serie 4000 / 14500 com VDD = 5 V
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
-name          = tab_livre_4000_v104.lib
+name          = tab_livre_4000_v105.lib
 type          = vector
 vcc           = 5000 mV
 icc           = 50 mA
@@ -2369,6 +2369,7 @@ LH0LH0GLH0LH0V
 HL1HL1GHL1HL1V
 
 .4042 16 ; 4 latches D
+XXX0000GXXXX00XV ; todas as entradas em 0: ponto de partida conhecido
 LLH0100GHLLH00HV
 LHL1001GLHLH00HV
 HLH0001GLHLH01LV
@@ -3672,6 +3673,7 @@ H1011XGX0001HV
 00001HG0LH001V
 
 .4076 16 ; 4 flip-flops D, 3-state
+00XXXX0G0000000V ; todas as entradas em 0: ponto de partida conhecido
 11ZZZZ1G0000000V
 00LLLL0G0000110V
 00HHLLCG0000110V
@@ -4347,6 +4349,7 @@ L111110GLLLLLLLV
 0110100G01LLLLLV
 
 .4162 16 ; contador decada, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -4394,6 +4397,7 @@ L111110GLLLLLLLV
 1K11111G01HHHHLV
 
 .4163 16 ; contador de 4 bits, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -4446,6 +4450,7 @@ L111110GLLLLLLLV
 0110101G10LLLLLV
 
 .4174 16 ; 6 flip-flops D com clear
+0X00X0XG0X0X00XV ; todas as entradas em 0: ponto de partida conhecido
 1L00L0LG0L0L10LV
 1L00L1HGCL0H10LV
 1H11H0LGCL0H10LV
@@ -4463,6 +4468,7 @@ L111110GLLLLLLLV
 0L01L0LG0L0L10LV
 
 .4175 16 ; 4 flip-flops D com clear
+0XX00XXG0XX00XXV ; todas as entradas em 0: ponto de partida conhecido
 1LH00HLG0LH00HLV
 1HL10HLGCLH00HLV
 1HL10HLGCLH01LHV
@@ -6698,6 +6704,7 @@ C111100G00110H0V
 1K10100G00LHLHLV
 
 .40162 16 ; contador decada, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -6740,6 +6747,7 @@ C111100G00110H0V
 1K10110G01HHLHLV
 
 .40163 16 ; contador de 4 bits, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -6792,6 +6800,7 @@ C111100G00110H0V
 1K00111G10LLLLLV
 
 .40174 16 ; 6 flip-flops D com clear
+0X00X0XG0X0X00XV ; todas as entradas em 0: ponto de partida conhecido
 1L00L0LG0L0L00LV
 1H10L1HGCH1H11HV
 1H10L1HGCH1H10LV
@@ -6809,6 +6818,7 @@ C111100G00110H0V
 0L10L0LG0L1L00LV
 
 .40175 16 ; 4 flip-flops D com clear
+0XX00XXG0XX00XXV ; todas as entradas em 0: ponto de partida conhecido
 1LH00HLG0LH00HLV
 1LH00HLGCLH00HLV
 1LH01LHGCLH01LHV
@@ -6935,6 +6945,7 @@ C111100G00110H0V
 1LLKKLLG011HH11V
 
 .40194 16 ; deslocador universal de 4 bits
+0000000G000XXXXV ; todas as entradas em 0: ponto de partida conhecido
 1000000G001LLLLV
 1100000G00KLLLLV
 1100000G00KLLLLV
@@ -6980,6 +6991,7 @@ C111100G00110H0V
 0110111G101LLLLV
 
 .40195 16 ; deslocador de 4 bits J-/K
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1000000G11HLLLLV
 1000000G0KHLLLLV
 1001000G0KHLLLHV
@@ -7196,6 +7208,7 @@ C111100G00110H0V
 0H00HL00HG0L10HL10LV
 
 .40374 20 ; 8 flip-flops D, 3-state
+0X00XX00XG0X00XX00XV ; todas as entradas em 0: ponto de partida conhecido
 0L00LL00LG1L00LL00LV
 1Z10ZZ10ZG0Z01ZZ00ZV
 1Z00ZZ10ZGCZ01ZZ00ZV

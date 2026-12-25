@@ -1,9 +1,9 @@
 ; Interface e segundas fontes: 8T, 81LS, 93xx, SN754xx
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
-name          = tab_livre_int_v104.lib
+name          = tab_livre_int_v105.lib
 type          = vector
 vcc           = 5000 mV
 icc           = 200 mA

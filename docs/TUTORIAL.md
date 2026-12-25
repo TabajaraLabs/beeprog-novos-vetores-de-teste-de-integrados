@@ -1,6 +1,6 @@
 # Testando CIs com vetores no BeeProg+ e em todos os programadores da Elnec: tutorial completo
 
-Versão 1.02 – 25/12/2026 – Tabajara Labs
+Versão 1.03 – 25/12/2026 – Tabajara Labs
 
 O BeeProg+, da Elnec, é um gravador universal. Ele também testa CIs lógicos, a partir de um arquivo de texto que qualquer um pode escrever. **O formato é padrão e vale para todos os programadores da Elnec que testam CIs por vetores**, porque pertence ao programa PG4UW, e não ao aparelho. Este tutorial vai do primeiro teste até uma CPU Z80 congelada no meio de um ciclo de barramento.
 
@@ -175,6 +175,12 @@ As bibliotecas deste repositório seguem a terceira regra: todo vetor é simulad
 ### O CI não é desligado entre vetores
 
 O estado passa de um vetor para o outro. É isso que permite testar contadores e memórias. Também significa que uma falha no vetor 10 pode provocar falhas em todos os seguintes. **O primeiro vetor que falhou é o que interessa.**
+
+### Antes do primeiro vetor, você não sabe nada
+
+Ninguém garante em que nível os pinos estavam antes do primeiro vetor. Se ele já traz `1` num pino de clock, isso pode ter sido uma borda de subida, ou não. Se traz o clear em `1`, o CI pode ter sido zerado antes, ou não.
+
+A cura custa uma linha: comece com um vetor que põe todas as entradas em 0 e não lê nada (`X` nas saídas). A v1.04 desta coleção errou nisso em 50 testes. O defeito só apareceu quando os vetores rodaram no simulador de outro testador, a Fairy IC Test Card do Apple II, em que os pinos começam em 1.
 
 ## 7. Do datasheet ao teste: 7400
 

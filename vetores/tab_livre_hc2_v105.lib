@@ -1,9 +1,9 @@
 ; Serie 74, entradas CMOS (HC, AC, AHC, C) - parte 2
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
-name          = tab_livre_hc2_v104.lib
+name          = tab_livre_hc2_v105.lib
 type          = vector
 vcc           = 5000 mV
 icc           = 100 mA
@@ -825,6 +825,7 @@ C0HLLLGLLLL00V
 0111011G1CLZZZZV
 
 .74398 20 ; 4 mux 2x1 com registro, saidas complementares
+0XX0000XXG0XX0000XXV ; todas as entradas em 0: ponto de partida conhecido
 0LH0000HLG1LH0000HLV
 0LH0100HLG0LH0000HLV
 0HL1101LHGCHL1110HLV
@@ -2463,6 +2464,7 @@ LLLLLLLGL00C01LV
 LLLLLLLGL1CC01LV
 
 .74595 16 ; deslocador de 8 bits com latch, 3-state
+XXXXXXXGX00000XV ; todas as entradas em 0: ponto de partida conhecido
 XXXXXXXGL10000XV
 XXXXXXXGL00000XV
 LLLLLLLGL10C00LV
@@ -2503,6 +2505,7 @@ ZZZZZZZGL1C011ZV
 ZZZZZZZGL1C011ZV
 
 .74596 16 ; deslocador de 8 bits com latch, coletor aberto
+XXXXXXXGX00000XV ; todas as entradas em 0: ponto de partida conhecido
 XXXXXXXGL10000XV
 XXXXXXXGL00000XV
 LLLLLLLGL10C00LV
@@ -4297,6 +4300,7 @@ C00ZZLZLZLZG1010101100CV
 C00LLZLZZZLG0111010000CV
 
 .74668 16 ; contador decada sobe/desce sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1100001G01LLLLHV ; carrega 0
 1K00001G01LLLLHV
 1100000G10LLLLHV
@@ -4347,6 +4351,7 @@ C00LLZLZZZLG0111010000CV
 1111000G00LLHHHV
 
 .74669 16 ; contador de 4 bits sobe/desce sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1100001G01LLLLHV ; carrega 0
 1K00001G01LLLLHV
 1100000G10LLLLHV
@@ -4964,6 +4969,7 @@ L00000000G10000000ZV
 110100100G0001LHHLLV
 
 .74692 20 ; contador decada com registro, clear sincrono
+000000000G0000XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 010000000G0010LLLLLV
 0K0000000G0010LLLLLV
 110000010G0010LLLLLV
@@ -5117,6 +5123,7 @@ L00000000G10000000ZV
 0K100100CG0101ZZZZLV
 
 .74693 20 ; contador de 4 bits com registro, clear sincrono
+000000000G0000XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 010000000G0010LLLLLV
 0K0000000G0010LLLLLV
 110000010G0010LLLLLV
@@ -5351,6 +5358,7 @@ L00000000G10000000ZV
 111101001G1000LLLLHV
 
 .74698 20 ; contador decada sobe/desce com registro, clear sincrono
+000000000G0000XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 110000100G0011LLLLHV
 1K0000100G0011LLLLHV
 110000110G0011LLLLHV
@@ -5442,6 +5450,7 @@ L00000000G10000000ZV
 010010010G0000HHLLXV
 
 .74699 20 ; contador de 4 bits sobe/desce com registro, clear sincrono
+000000000G0000XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 110000100G0011LLLLHV
 1K0000100G0011LLLLHV
 110000110G0011LLLLHV
@@ -5804,6 +5813,7 @@ L00000000G10000000ZV
 10011001111GCZZZZZZZZZZV
 
 .74823 24 ; registro de 9 bits 3-state, clear e enable
+00000000000G00XXXXXXXXXV ; todas as entradas em 0: ponto de partida conhecido
 00000010001G00LLLLLLLLLV
 01000010001GC0LLLHLLLLHV
 11000011111GC1ZZZZZZZZZV
@@ -6819,6 +6829,7 @@ L00000000G10000000ZV
 11111000011GHKLLLLLLLL1V
 
 .74869 24 ; contador de 8 bits sobe/desce, clear sincrono
+00000000000GX0XXXXXXXX0V ; todas as entradas em 0: ponto de partida conhecido
 00000000001GH1LLLLLLLL1V
 00000000001GHKLLLLLLLL1V
 01000011111GH1LLLLLLLL1V ; carrega
@@ -6931,6 +6942,7 @@ L00000000G10000000ZV
 10000100110GL1LLLLLLLL1V
 
 .74873 24 ; 2 latches de 4 bits, 3-state, clear
+00000000000G00XXXXXXXX0V ; todas as entradas em 0: ponto de partida conhecido
 10000000010G00LLLLLLLL0V
 10000010011G00ZZZZLLLL0V
 10001110011G10ZZZZLLLL0V
@@ -7056,6 +7068,7 @@ L00000000G10000000ZV
 00111111100G1CLHHHLLLL0V
 
 .74876 24 ; 2 registros de 4 bits inversores, 3-state, preset
+00000000000G00XXXXXXXX0V ; todas as entradas em 0: ponto de partida conhecido
 10001001011G00ZZZZLLLL0V
 10001001011G00ZZZZHLHHCV
 00101001010G1CLHLHLLLL0V
@@ -7507,6 +7520,7 @@ L01L01G01L01LV
 1Z01ZZ10ZG0Z01ZZ01ZV
 
 .742374 20 ; 8 flip-flops D, 3-state (= 74374)
+0X00XX00XG0X00XX00XV ; todas as entradas em 0: ponto de partida conhecido
 0L00LL00LG1L00LL00LV
 1Z00ZZ00ZG0Z00ZZ00ZV
 1Z00ZZ00ZGCZ00ZZ00ZV

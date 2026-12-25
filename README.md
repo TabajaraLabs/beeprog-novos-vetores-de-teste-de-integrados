@@ -2,7 +2,7 @@
 
 Bibliotecas de vetores para testar CIs no BeeProg+ e em **todos os programadores da Elnec** que testam CIs por vetores, de uma porta 7400 a uma CPU Z80. O formato `.lib` é padrão: pertence ao PG4UW, o programa que atende a linha toda, e não a um aparelho. São de graça, abertas e feitas a partir de datasheets.
 
-**722 testes, 66.307 vetores**, um gerador automático e um [tutorial completo](docs/TUTORIAL.md) ([PDF](docs/TUTORIAL.pdf)) para escrever os seus.
+**722 testes, 66.357 vetores**, um gerador automático e um [tutorial completo](docs/TUTORIAL.md) ([PDF](docs/TUTORIAL.pdf)) para escrever os seus.
 
 Um presente de Natal da Tabajara Labs para a comunidade de retrocomputação e manutenção. 25/12/2026.
 
@@ -57,6 +57,11 @@ A [lista completa](docs/LISTA_DE_CIS.md) diz, para cada periférico, o que é te
 ## Formato do arquivão
 
 Uma linha por vetor, um caractere por pino, do pino 1 ao último: `G` terra, `V` alimentação, `0` e `1` entradas, `C` e `K` pulsos, `L`, `H` e `Z` saídas esperadas, `X` não conferir. Primeiro soltam-se os pinos de barramento, depois aplicam-se os níveis, depois os pulsos, e por fim lê-se. Nos testes gerados, a ordem dos níveis não importa.
+
+## Mudanças
+
+- **v1.05 (25/12/2026):** 50 testes ganharam um vetor inicial com todas as entradas em 0. Antes, eles supunham que os pinos já começavam em 0, coisa que o testador não garante, e um CI bom podia reprovar logo no começo. Os afetados são principalmente registradores, contadores e memórias, como 74163, 74174, 74273 e 74595. **Se você baixou a v1.04, troque os arquivos.**
+- **v1.04 (25/12/2026):** primeira versão pública.
 
 ## Como foi feito
 

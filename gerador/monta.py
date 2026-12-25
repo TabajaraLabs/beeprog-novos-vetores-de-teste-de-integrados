@@ -1,7 +1,8 @@
-import sys, os, json, re, collections, ve, t74d, tmpu, tintel, t65, tzcpu
+import sys, os, json, re, collections, ve, t74d, tmpu, tintel, t65, tzcpu, conf
 from motor import *
-S = sys.argv[1]; V = 'v104'; os.makedirs(S+'/vetores', exist_ok=True); os.makedirs(S+'/arquivao', exist_ok=True)
+S = sys.argv[1]; V = 'v105'; os.makedirs(S+'/vetores', exist_ok=True); os.makedirs(S+'/arquivao', exist_ok=True)
 for c in CIS.values(): Gera(c).faz()
+_,m1,e = conf.confere(conf.ELN,'Elnec',False); _,m2,r = conf.confere(conf.RCT,'RCT',False)
 chave = lambda n: (int(re.search(r'\d+', n).group()), n)
 g74 = sorted((c for c in CIS.values() if c.fam == '74'), key=lambda c: chave(c.nome)); g4 = sorted((c for c in CIS.values() if c.fam == '4000'), key=lambda c: chave(c.nome)); gi = [c for c in CIS.values() if c.fam == 'INT']; gm = [c for c in CIS.values() if c.fam == 'MPU']; gx = [c for c in CIS.values() if c.fam in ('MPUX','INTELX','65X')]; gz = [c for c in CIS.values() if c.fam == 'Z80']; gzx = [c for c in CIS.values() if c.fam == 'Z80X']; gn = [c for c in CIS.values() if c.fam == 'INTEL']; g6 = [c for c in CIS.values() if c.fam == '65']; gd = [c for c in CIS.values() if c.fam == 'DISP']
 t = [c for c in g74 if c.ttl]; h = [c for c in g74 if c.cmos]
@@ -12,7 +13,7 @@ def lib(nome, tit, comp, icc, l):
     o = f'''; {tit}
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
 name          = {nome}
 type          = vector
@@ -49,13 +50,16 @@ for c in g74+g4+gi+gm+gn+g6+gd+gz+gx+gzx:
 for g in ve.lineares():
     l = [x.split(' ; ', 1) for x in g.l]; reg.append(dict(name=g.nome, pins=g.n, vcc=list(g.v), gnd=list(g.g), levels=['TTL'], description=g.nota, vectors=[dict(v=x[0], note=x[1]) if len(x) > 1 else dict(v=x[0]) for x in l]))
 nomes = [x['name'] for x in reg]; assert len(set(nomes)) == len(nomes), [n for n, k in collections.Counter(nomes).items() if k > 1]
-base = f'{S}/arquivao/vetores_tabajara_v1.04'
-json.dump(dict(format='tabajara-ic-vectors', version='1.04', license='CC BY 4.0', author='Tabajara Labs', date='2026-12-25', supply_volts=5, ics=reg), open(base+'.json','w'), indent=0)
+base = f'{S}/arquivao/vetores_tabajara_v1.05'
+json.dump(dict(format='tabajara-ic-vectors', version='1.05', license='CC BY 4.0', author='Tabajara Labs', date='2026-12-25', supply_volts=5, ics=reg), open(base+'.json','w'), indent=0)
 with open(base+'.txt','w') as f:
-    f.write('# Tabajara Labs - vetores de teste v1.04 (25/12/2026). (c) 2026 Tabajara Labs, CC BY 4.0. Formato: LEIA-ME / README\n')
+    f.write('# Tabajara Labs - vetores de teste v1.05 (25/12/2026). (c) 2026 Tabajara Labs, CC BY 4.0. Formato: LEIA-ME / README\n')
     for x in reg: f.write(f"\n.{x['name']} {x['pins']} ; {x['description']}\n" + '\n'.join(y['v'] + (' ; '+y['note'] if 'note' in y else '') for y in x['vectors']) + '\n')
 import csv
+vis = e | r; mau = {x[0] for x in m1+m2}
 with open(base+'_indice.csv','w',newline='') as f:
     w = csv.writer(f, delimiter=';'); w.writerow(['CI','pinos','vetores','niveis','descricao'])
     for x in reg: w.writerow([x['name'], x['pins'], len(x['vectors']), '/'.join(x['levels']), x['description']])
 print('ARQUIVAO', len(reg), 'CIs', sum(len(x['vectors']) for x in reg), 'vetores'); print('CIs logicos', len(CIS), 'cobertura', sum(c.cob[0] for c in CIS.values()), sum(c.cob[1] for c in CIS.values()))
+print('conferidos por fonte externa:', len(vis), 'dos quais com alguma divergencia', len(mau), sorted(mau))
+print('so Elnec', len(e), 'so RCT', len(r-e))

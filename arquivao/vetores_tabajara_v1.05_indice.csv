@@ -56,7 +56,7 @@ CI;pinos;vetores;niveis;descricao
 7465;14;29;TTL/CMOS;AND-OR-INV 4-2-3-2, coletor aberto
 7470;14;74;TTL/CMOS;flip-flop JK com portas, borda de subida
 7472;14;102;TTL/CMOS;flip-flop JK mestre-escravo com portas
-7473;14;31;TTL/CMOS;2 flip-flops JK com clear
+7473;14;32;TTL/CMOS;2 flip-flops JK com clear
 7474;14;21;TTL/CMOS;2 flip-flops D
 7475;16;50;TTL/CMOS;4 latches com saidas complementares
 7476;16;26;TTL/CMOS;2 flip-flops JK com preset e clear
@@ -67,7 +67,7 @@ CI;pinos;vetores;niveis;descricao
 7485;16;13;TTL/CMOS;comparador de 4 bits
 7486;14;4;TTL/CMOS;4 XOR de 2
 7487;14;11;TTL/CMOS;verdadeiro/complemento/0/1 de 4 bits
-7489;16;208;TTL/CMOS;RAM 16x4, coletor aberto, saida invertida
+7489;16;209;TTL/CMOS;RAM 16x4, coletor aberto, saida invertida
 7490;14;36;TTL/CMOS;contador decada 2x5
 7491;14;38;TTL/CMOS;deslocador de 8 bits serie
 7492;14;32;TTL/CMOS;contador por 12, 2x6
@@ -75,12 +75,12 @@ CI;pinos;vetores;niveis;descricao
 7495;14;26;TTL/CMOS;deslocador de 4 bits
 7496;16;27;TTL/CMOS;deslocador de 5 bits
 74100;24;35;TTL/CMOS;2 x 4 latches
-74107;14;137;TTL/CMOS;2 flip-flops JK com clear
+74107;14;138;TTL/CMOS;2 flip-flops JK com clear
 74109;16;38;TTL/CMOS;2 flip-flops J-/K, borda de subida
 74112;16;76;TTL/CMOS;2 flip-flops JK, borda de descida
-74113;14;45;TTL/CMOS;2 flip-flops JK com preset
+74113;14;46;TTL/CMOS;2 flip-flops JK com preset
 74114;14;36;TTL/CMOS;2 flip-flops JK, clock e clear comuns
-74116;24;97;TTL/CMOS;2 x 4 latches com clear
+74116;24;98;TTL/CMOS;2 x 4 latches com clear
 74125;14;4;TTL/CMOS;4 buffers 3-state, /OE
 74126;14;4;TTL/CMOS;4 buffers 3-state, OE
 74128;14;4;TTL/CMOS;4 NOR de 2, driver de linha
@@ -109,38 +109,38 @@ CI;pinos;vetores;niveis;descricao
 74159;24;64;TTL/CMOS;decodificador 4x16, coletor aberto
 74160;16;43;TTL/CMOS;contador decada, clear assincrono
 74161;16;49;TTL/CMOS;contador de 4 bits, clear assincrono
-74162;16;40;TTL/CMOS;contador decada, clear sincrono
-74163;16;51;TTL/CMOS;contador de 4 bits, clear sincrono
+74162;16;41;TTL/CMOS;contador decada, clear sincrono
+74163;16;52;TTL/CMOS;contador de 4 bits, clear sincrono
 74164;14;25;TTL/CMOS;deslocador de 8 bits, saida paralela
 74165;16;147;TTL/CMOS;deslocador de 8 bits, entrada paralela
 74166;16;53;TTL/CMOS;deslocador de 8 bits, carga sincrona
-74168;16;68;TTL/CMOS;contador decada sobe/desce sincrono
-74169;16;58;TTL/CMOS;contador de 4 bits sobe/desce sincrono
+74168;16;69;TTL/CMOS;contador decada sobe/desce sincrono
+74169;16;59;TTL/CMOS;contador de 4 bits sobe/desce sincrono
 74170;16;80;TTL/CMOS;memoria 4x4, coletor aberto
 74173;16;30;TTL/CMOS;4 flip-flops D, 3-state, 2 enables
-74174;16;20;TTL/CMOS;6 flip-flops D com clear
-74175;16;14;TTL/CMOS;4 flip-flops D com clear, saidas complementares
+74174;16;21;TTL/CMOS;6 flip-flops D com clear
+74175;16;15;TTL/CMOS;4 flip-flops D com clear, saidas complementares
 74176;14;30;TTL/CMOS;contador decada com carga
 74177;14;35;TTL/CMOS;contador binario com carga
 74178;14;28;TTL/CMOS;deslocador de 4 bits, carga paralela
-74179;16;70;TTL/CMOS;deslocador de 4 bits com clear, carga paralela
+74179;16;71;TTL/CMOS;deslocador de 4 bits com clear, carga paralela
 74180;14;40;TTL/CMOS;paridade de 8 bits
 74181;24;160;TTL/CMOS;ULA de 4 bits
 74182;16;93;TTL/CMOS;gerador de vai-um antecipado
 74183;14;8;TTL/CMOS;2 somadores completos
 74185;16;88;TTL/CMOS;conversor binario para BCD
-74189;16;208;TTL/CMOS;RAM 16x4, 3-state, saida invertida
+74189;16;209;TTL/CMOS;RAM 16x4, 3-state, saida invertida
 74190;16;47;TTL/CMOS;contador decada sobe/desce
 74191;16;59;TTL/CMOS;contador de 4 bits sobe/desce
 74192;16;48;TTL/CMOS;contador decada sobe/desce, 2 clocks
 74193;16;58;TTL/CMOS;contador de 4 bits sobe/desce, 2 clocks
 74194;16;39;TTL/CMOS;deslocador universal de 4 bits
-74195;16;40;TTL/CMOS;deslocador de 4 bits J-/K
+74195;16;41;TTL/CMOS;deslocador de 4 bits J-/K
 74196;14;31;TTL/CMOS;contador decada com carga
 74197;14;32;TTL/CMOS;contador binario com carga
 74198;24;53;TTL/CMOS;deslocador universal de 8 bits
 74199;24;39;TTL/CMOS;deslocador de 8 bits J-/K
-74219;16;208;TTL/CMOS;RAM 16x4, 3-state, saida direta
+74219;16;209;TTL/CMOS;RAM 16x4, 3-state, saida direta
 74230;20;7;TTL/CMOS;8 buffers 3-state: 4 inversores + 4 diretos
 74231;20;7;TTL/CMOS;8 buffers inversores 3-state, 2G ativo alto
 74237;16;46;TTL/CMOS;decodificador 3x8 com latch, saida alta
@@ -164,21 +164,21 @@ CI;pinos;vetores;niveis;descricao
 74259;16;83;TTL/CMOS;latch enderecavel de 8 bits
 74260;14;35;TTL/CMOS;2 NOR de 5
 74266;14;5;TTL/CMOS;4 XNOR de 2, coletor aberto
-74273;20;17;TTL/CMOS;8 flip-flops D com clear
+74273;20;18;TTL/CMOS;8 flip-flops D com clear
 74276;20;29;TTL/CMOS;4 flip-flops J-/K, borda de descida
 74279;16;35;TTL/CMOS;4 latches /S-/R
 74280;14;26;TTL/CMOS;paridade de 9 bits
 74283;16;82;TTL/CMOS;somador de 4 bits
 74284;16;94;TTL/CMOS;multiplicador 4x4, parte alta, coletor aberto
 74285;16;156;TTL/CMOS;multiplicador 4x4, parte baixa, coletor aberto
-74289;16;208;TTL/CMOS;RAM 16x4, coletor aberto, saida invertida
+74289;16;209;TTL/CMOS;RAM 16x4, coletor aberto, saida invertida
 74290;14;38;TTL/CMOS;contador decada 2x5
 74293;14;30;TTL/CMOS;contador binario 2x8
 74295;14;30;TTL/CMOS;deslocador de 4 bits, 3-state
 74298;16;32;TTL/CMOS;4 mux 2x1 com registro (descida)
 74299;20;59;TTL/CMOS;deslocador universal de 8 bits, 3-state
-74319;16;208;TTL/CMOS;RAM 16x4, coletor aberto, saida direta
-74323;20;68;TTL/CMOS;deslocador universal de 8 bits, 3-state, clear sincrono
+74319;16;209;TTL/CMOS;RAM 16x4, coletor aberto, saida direta
+74323;20;69;TTL/CMOS;deslocador universal de 8 bits, 3-state, clear sincrono
 74340;20;6;TTL/CMOS;8 buffers inversores 3-state (= 74240)
 74341;20;7;TTL/CMOS;8 buffers 3-state, 2G ativo alto (= 74241)
 74344;20;7;TTL/CMOS;8 buffers 3-state (= 74244)
@@ -209,7 +209,7 @@ CI;pinos;vetores;niveis;descricao
 74390;16;38;TTL/CMOS;2 contadores decada 2x5
 74393;14;58;TTL/CMOS;2 contadores binarios de 4 bits
 74395;16;28;TTL/CMOS;deslocador de 4 bits, 3-state
-74398;20;21;TTL/CMOS;4 mux 2x1 com registro, saidas complementares
+74398;20;22;TTL/CMOS;4 mux 2x1 com registro, saidas complementares
 74399;16;24;TTL/CMOS;4 mux 2x1 com registro (subida)
 74425;14;4;TTL/CMOS;4 buffers 3-state, /OE
 74426;14;4;TTL/CMOS;4 buffers 3-state, OE
@@ -241,8 +241,8 @@ CI;pinos;vetores;niveis;descricao
 74590;16;322;TTL/CMOS;contador de 8 bits com registro, 3-state
 74591;16;322;TTL/CMOS;contador de 8 bits com registro, coletor aberto
 74594;16;37;TTL/CMOS;deslocador de 8 bits com latch, 2 clears
-74595;16;38;TTL/CMOS;deslocador de 8 bits com latch, 3-state
-74596;16;49;TTL/CMOS;deslocador de 8 bits com latch, coletor aberto
+74595;16;39;TTL/CMOS;deslocador de 8 bits com latch, 3-state
+74596;16;50;TTL/CMOS;deslocador de 8 bits com latch, coletor aberto
 74597;16;164;TTL/CMOS;deslocador de 8 bits com latch de entrada
 74599;16;107;TTL/CMOS;deslocador de 8 bits com latch, 2 clears, coletor aberto
 74620;20;50;TTL/CMOS;transceptor inversor, 2 enables
@@ -265,8 +265,8 @@ CI;pinos;vetores;niveis;descricao
 74652;24;56;TTL/CMOS;transceptor com registros, 2 enables
 74653;24;87;TTL/CMOS;transceptor inversor com registros, lado A coletor aberto
 74654;24;79;TTL/CMOS;transceptor com registros, lado A coletor aberto
-74668;16;48;TTL/CMOS;contador decada sobe/desce sincrono
-74669;16;59;TTL/CMOS;contador de 4 bits sobe/desce sincrono
+74668;16;49;TTL/CMOS;contador decada sobe/desce sincrono
+74669;16;60;TTL/CMOS;contador de 4 bits sobe/desce sincrono
 74670;16;80;TTL/CMOS;memoria 4x4, 3-state
 74682;20;45;TTL/CMOS;comparador de 8 bits, pull-up nas entradas Q
 74683;20;45;TTL/CMOS;comparador de 8 bits, coletor aberto
@@ -276,12 +276,12 @@ CI;pinos;vetores;niveis;descricao
 74689;20;42;TTL/CMOS;comparador de 8 bits, /P=Q, coletor aberto
 74690;20;94;TTL/CMOS;contador decada com registro, 3-state
 74691;20;92;TTL/CMOS;contador de 4 bits com registro, 3-state
-74692;20;151;TTL/CMOS;contador decada com registro, clear sincrono
-74693;20;69;TTL/CMOS;contador de 4 bits com registro, clear sincrono
+74692;20;152;TTL/CMOS;contador decada com registro, clear sincrono
+74693;20;70;TTL/CMOS;contador de 4 bits com registro, clear sincrono
 74696;20;77;TTL/CMOS;contador decada sobe/desce com registro
 74697;20;82;TTL/CMOS;contador de 4 bits sobe/desce com registro
-74698;20;89;TTL/CMOS;contador decada sobe/desce com registro, clear sincrono
-74699;20;87;TTL/CMOS;contador de 4 bits sobe/desce com registro, clear sincrono
+74698;20;90;TTL/CMOS;contador decada sobe/desce com registro, clear sincrono
+74699;20;88;TTL/CMOS;contador de 4 bits sobe/desce com registro, clear sincrono
 74740;20;7;TTL/CMOS;8 buffers inversores 3-state (= 74240)
 74741;20;8;TTL/CMOS;8 buffers 3-state, 2G ativo alto (= 74241)
 74744;20;7;TTL/CMOS;8 buffers 3-state (= 74244)
@@ -301,7 +301,7 @@ CI;pinos;vetores;niveis;descricao
 74808;20;4;TTL/CMOS;6 AND de 2, driver
 74821;24;21;TTL/CMOS;registro de 10 bits 3-state
 74822;24;20;TTL/CMOS;registro de 10 bits 3-state inversor
-74823;24;31;TTL/CMOS;registro de 9 bits 3-state, clear e enable
+74823;24;32;TTL/CMOS;registro de 9 bits 3-state, clear e enable
 74824;24;24;TTL/CMOS;registro de 9 bits 3-state, clear e enable inversor
 74825;24;28;TTL/CMOS;registro de 8 bits 3-state, clear, enable e 3 /OE
 74826;24;45;TTL/CMOS;registro de 8 bits 3-state, clear, enable e 3 /OE inversor
@@ -319,10 +319,10 @@ CI;pinos;vetores;niveis;descricao
 74863;24;66;TTL/CMOS;transceptor de 9 bits
 74864;24;67;TTL/CMOS;transceptor de 9 bits inversor
 74867;24;112;TTL/CMOS;contador de 8 bits sobe/desce, clear assincrono
-74869;24;110;TTL/CMOS;contador de 8 bits sobe/desce, clear sincrono
-74873;24;75;TTL/CMOS;2 latches de 4 bits, 3-state, clear
+74869;24;111;TTL/CMOS;contador de 8 bits sobe/desce, clear sincrono
+74873;24;76;TTL/CMOS;2 latches de 4 bits, 3-state, clear
 74874;24;46;TTL/CMOS;2 registros de 4 bits, 3-state, clear
-74876;24;19;TTL/CMOS;2 registros de 4 bits inversores, 3-state, preset
+74876;24;20;TTL/CMOS;2 registros de 4 bits inversores, 3-state, preset
 74880;24;33;TTL/CMOS;2 latches de 4 bits inversores, 3-state, preset
 741000;14;4;TTL/CMOS;4 NAND de 2, buffer
 741002;14;4;TTL/CMOS;4 NOR de 2, buffer
@@ -346,7 +346,7 @@ CI;pinos;vetores;niveis;descricao
 742244;20;6;TTL/CMOS;8 buffers 3-state (= 74244)
 742245;20;34;TTL/CMOS;transceptor de 8 bits (= 74245)
 742373;20;24;TTL/CMOS;8 latches, 3-state (= 74373)
-742374;20;20;TTL/CMOS;8 flip-flops D, 3-state (= 74374)
+742374;20;21;TTL/CMOS;8 flip-flops D, 3-state (= 74374)
 742540;20;17;TTL/CMOS;8 buffers inversores 3-state (= 74540)
 742541;20;15;TTL/CMOS;8 buffers 3-state (= 74541)
 742645;20;36;TTL/CMOS;transceptor de 8 bits (= 74645)
@@ -409,7 +409,7 @@ CI;pinos;vetores;niveis;descricao
 4035;16;78;CMOS;deslocador de 4 bits J-/K, saida direta ou invertida
 4040;16;618;CMOS;"contador binario de 12 estagios; os 2 ultimos so em zero"
 4041;14;2;CMOS;4 buffers com saida direta e invertida
-4042;16;30;CMOS;4 latches D
+4042;16;31;CMOS;4 latches D
 4043;16;32;CMOS;4 latches SR (NOR), 3-state
 4044;16;47;CMOS;4 latches SR (NAND), 3-state
 4048;16;113;CMOS;porta de 8 entradas programavel, 3-state
@@ -429,7 +429,7 @@ CI;pinos;vetores;niveis;descricao
 4072;14;16;CMOS;2 OR de 4
 4073;14;13;CMOS;3 AND de 3
 4075;14;9;CMOS;3 OR de 3
-4076;16;29;CMOS;4 flip-flops D, 3-state
+4076;16;30;CMOS;4 flip-flops D, 3-state
 4077;14;5;CMOS;4 XNOR de 2
 4078;14;34;CMOS;NOR de 8 (saida OR do pino 1 nao conferida)
 4081;14;6;CMOS;4 AND de 2
@@ -444,10 +444,10 @@ CI;pinos;vetores;niveis;descricao
 4099;16;83;CMOS;latch enderecavel de 8 bits
 4160;16;47;CMOS;contador decada, clear assincrono
 4161;16;50;CMOS;contador de 4 bits, clear assincrono
-4162;16;45;CMOS;contador decada, clear sincrono
-4163;16;50;CMOS;contador de 4 bits, clear sincrono
-4174;16;15;CMOS;6 flip-flops D com clear
-4175;16;16;CMOS;4 flip-flops D com clear
+4162;16;46;CMOS;contador decada, clear sincrono
+4163;16;51;CMOS;contador de 4 bits, clear sincrono
+4174;16;16;CMOS;6 flip-flops D com clear
+4175;16;17;CMOS;4 flip-flops D com clear
 4194;16;36;CMOS;deslocador universal de 4 bits
 4502;16;14;CMOS;6 inversores com strobe, 3-state
 4503;16;6;CMOS;6 buffers 3-state, 4+2
@@ -485,20 +485,20 @@ CI;pinos;vetores;niveis;descricao
 40107;8;4;CMOS;2 NAND de 2, dreno aberto
 40160;16;46;CMOS;contador decada, clear assincrono
 40161;16;51;CMOS;contador de 4 bits, clear assincrono
-40162;16;40;CMOS;contador decada, clear sincrono
-40163;16;50;CMOS;contador de 4 bits, clear sincrono
-40174;16;15;CMOS;6 flip-flops D com clear
-40175;16;16;CMOS;4 flip-flops D com clear
+40162;16;41;CMOS;contador decada, clear sincrono
+40163;16;51;CMOS;contador de 4 bits, clear sincrono
+40174;16;16;CMOS;6 flip-flops D com clear
+40175;16;17;CMOS;4 flip-flops D com clear
 40192;16;44;CMOS;contador decada sobe/desce, 2 clocks
 40193;16;60;CMOS;contador de 4 bits sobe/desce, 2 clocks
-40194;16;43;CMOS;deslocador universal de 4 bits
-40195;16;35;CMOS;deslocador de 4 bits J-/K
+40194;16;44;CMOS;deslocador universal de 4 bits
+40195;16;36;CMOS;deslocador de 4 bits J-/K
 40240;20;6;CMOS;8 buffers inversores 3-state
 40244;20;7;CMOS;8 buffers 3-state
 40245;20;42;CMOS;transceptor de 8 bits (= 74245)
 40257;16;30;CMOS;4 mux 2x1, 3-state
 40373;20;84;CMOS;8 latches, 3-state
-40374;20;20;CMOS;8 flip-flops D, 3-state
+40374;20;21;CMOS;8 flip-flops D, 3-state
 8T95;16;16;TTL;6 buffers 3-state, 2 /OE (= 74365)
 8T96;16;14;TTL;6 inversores 3-state, 2 /OE (= 74366)
 8T97;16;8;TTL;6 buffers 3-state, 4+2 (= 74367)
@@ -540,8 +540,8 @@ SN55452;8;4;TTL;2 drivers NAND, coletor aberto
 SN55453;8;4;TTL;2 drivers OR, coletor aberto
 SN55454;8;4;TTL;2 drivers NOR, coletor aberto
 MCM6810;24;529;TTL;RAM 128x8
-MC6821;40;404;TTL;"PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado"
-MC6820;40;404;TTL;"PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado"
+MC6821;40;405;TTL;"PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado"
+MC6820;40;405;TTL;"PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado"
 MC146818;24;621;CMOS;"relogio com RAM: testa a RAM, VRT e reset; nao testa o relogio"
 MC146818A;24;621;CMOS;"relogio com RAM: testa a RAM, VRT e reset; nao testa o relogio"
 MC146823;40;448;CMOS;"interface paralela CMOS, 3 portas; saidas CA2/CB2 nao testadas"
@@ -580,7 +580,7 @@ MCM68HC34_COMPL;40;516;TTL;complemento do teste do MCM68HC34: RAM com o padrao i
 6523;40;247;TTL;interface de 3 portas
 6525;40;247;TTL;"interface de 3 portas: modo 0; o modo de interrupcao nao e testado"
 6529;20;100;TTL;porta simples de 8 bits
-R65C21;40;404;TTL;PIA CMOS: 2 portas de 8 bits
+R65C21;40;405;TTL;PIA CMOS: 2 portas de 8 bits
 R65C22;40;439;TTL;"VIA CMOS: portas, interrupcoes e timers; nao testa o shift register"
 R65C51;28;137;TTL;"ACIA CMOS: registros e sinais de modem; nao testa a serial"
 DISP7_ANODO;10;2;CMOS;display de 7 segmentos, anodo comum: e d com c dp / b a com f g
@@ -603,7 +603,7 @@ MC6844_X;40;137;TTL;"EXPERIMENTAL. DMAC: registros de endereco e contagem; nao t
 8257_X;40;146;TTL;"EXPERIMENTAL (clock maximo de 4 us). DMA: registros; a transferencia nao e testada"
 8251A_X;28;352;TTL;"EXPERIMENTAL (clock maximo de 1,35 us). USART: comandos, status e modem; nao testa a serial"
 8279_X;40;675;TTL;"EXPERIMENTAL (depende do clock interno). RAM do display e FIFO; nao testa a varredura"
-6520_X;40;404;TTL;EXPERIMENTAL (pulso de clock maximo de 25 us). PIA: 2 portas de 8 bits
+6520_X;40;405;TTL;EXPERIMENTAL (pulso de clock maximo de 25 us). PIA: 2 portas de 8 bits
 6522_X;40;439;TTL;"EXPERIMENTAL (pulso de clock maximo de 25 us). VIA: portas, interrupcoes e timers; nao testa o shift register"
 6526_X;40;189;TTL;"EXPERIMENTAL (ciclo maximo de 20 us). CIA: portas, /FLAG e timer A; nao testa TOD nem serial"
 6532_RAM_X;40;988;TTL;EXPERIMENTAL (ciclo maximo de 20 us). RIOT: RAM 128x8

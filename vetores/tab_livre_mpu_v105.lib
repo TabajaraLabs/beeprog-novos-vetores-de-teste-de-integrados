@@ -1,9 +1,9 @@
 ; Perifericos e memorias de microprocessador, entradas TTL
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
-name          = tab_livre_mpu_v104.lib
+name          = tab_livre_mpu_v105.lib
 type          = vector
 vcc           = 5000 mV
 icc           = 200 mA
@@ -541,6 +541,7 @@ GZZZZZZZZ10010111111111V ; chip select do pino 15 desativa
 GHLLHLLHL10010011111111V
 
 .MC6821 40 ; PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado
+GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0 ; todas as entradas em 0: ponto de partida conhecido
 GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ000ZZ00 ; reset
 GXXXXXXXXZZZZZZZZ00V1101CZZZZZZZZ000ZZ00
 GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ100ZZ00
@@ -947,6 +948,7 @@ GXXXXXXXXZZZZZZZZ0XV1101CZZZZZZZZ001ZZX0
 GXXXXXXXXZZZZZZZZ0XV11010ZZZZZZZZ101ZZX0
 
 .MC6820 40 ; PIA: 2 portas de 8 bits; handshake automatico de CA2/CB2 nao testado
+GXXXXXXXXXXXXXXXX0XV00000XXXXXXXX000XXX0 ; todas as entradas em 0: ponto de partida conhecido
 GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ000ZZ00 ; reset
 GXXXXXXXXZZZZZZZZ00V1101CZZZZZZZZ000ZZ00
 GXXXXXXXXZZZZZZZZ00V11010ZZZZZZZZ100ZZ00

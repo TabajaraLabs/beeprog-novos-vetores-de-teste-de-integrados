@@ -1,9 +1,9 @@
 ; Serie 74, entradas CMOS (HC, AC, AHC, C) - parte 1
 ; (c) 2026 Tabajara Labs - licenca CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 ; Vetores originais, gerados por simulacao de falhas a partir de modelos funcionais
-; Gerador: gerador_livre_v1.04 - 25/12/2026
+; Gerador: gerador_livre_v1.05 - 25/12/2026
 ; Situacao: SIMULADO. Ainda nao testado no BeeProg+ com CI real.
-name          = tab_livre_hc1_v104.lib
+name          = tab_livre_hc1_v105.lib
 type          = vector
 vcc           = 5000 mV
 icc           = 100 mA
@@ -1071,6 +1071,7 @@ X1000HGL001C1V
 X1010HGL101C1V
 
 .7473 14 ; 2 flip-flops JK com clear
+000V000XX0GXX0 ; todas as entradas em 0: ponto de partida conhecido
 000V010HL0GLH0
 C10VC10HL0GLH0
 C10V110HL0GHL1
@@ -1441,6 +1442,7 @@ L00V0XXXXLGH01
 00HX0HG0H0XL1V
 
 .7489 16 ; RAM 16x4, coletor aberto, saida invertida
+0000X0XGX0X0000V ; todas as entradas em 0: ponto de partida conhecido
 0110Z0ZGZ0Z0000V
 0010Z0ZGZ0Z0000V
 0000X0XGX0X0000V
@@ -1887,6 +1889,7 @@ X01LLXGHL011XX11HHHL110V
 X01LLXGHH111XX11HHHL110V
 
 .74107 14 ; 2 flip-flops JK com clear
+0XX0XXG000000V ; todas as entradas em 0: ponto de partida conhecido
 0HL1LHG000001V
 1LH1LHG0011C1V
 1HL1LHG0C10C1V
@@ -2144,6 +2147,7 @@ C011HLHGH000001V
 0010HHLGH010010V
 
 .74113 14 ; 2 flip-flops JK com preset
+0000XXGXX0000V ; todas as entradas em 0: ponto de partida conhecido
 0001HLGLH0000V
 C001HLGLH0000V
 C101LHGLH000CV
@@ -2229,6 +2233,7 @@ C110HLGLH010CV
 0110HHGHL101CV
 
 .74116 24 ; 2 x 4 latches com clear
+0000X0X0X0XG0000X0X0X0XV ; todas as entradas em 0: ponto de partida conhecido
 1010L0L0L0LG1110L0L0L0LV
 1010L1L0L0LG0111L1L0L0LV
 1000L1H0L0LG0111L1L0L0LV
@@ -3401,6 +3406,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 1010111G10HHHLLV
 
 .74162 16 ; contador decada, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -3443,6 +3449,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 0K11100G11LLLLLV
 
 .74163 16 ; contador de 4 bits, clear sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 0100000G10LLLLLV
 0K00000G10LLLLLV
 1100000G10LLLLLV
@@ -3727,6 +3734,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 100001KG0110L00V
 
 .74168 16 ; contador decada sobe/desce sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1100001G01LLLLHV ; carrega 0
 1K00001G01LLLLHV
 1100000G10LLLLHV
@@ -3797,6 +3805,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 1101111G10HHLLXV
 
 .74169 16 ; contador de 4 bits sobe/desce sincrono
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1100001G01LLLLHV ; carrega 0
 1K00001G01LLLLHV
 1100000G10LLLLHV
@@ -3971,6 +3980,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 01ZZZZ0G1001000V
 
 .74174 16 ; 6 flip-flops D com clear
+0X00X0XG0X0X00XV ; todas as entradas em 0: ponto de partida conhecido
 1L10L0LG0L0L00LV
 1H10L1HGCL0L01HV
 0L10L1LGCL0L01LV
@@ -3993,6 +4003,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 0L01L0LG0L1L00LV
 
 .74175 16 ; 4 flip-flops D com clear, saidas complementares
+0XX00XXG0XX00XXV ; todas as entradas em 0: ponto de partida conhecido
 1LH10HLG0LH00HLV
 1HL10HLGCHL10HLV
 1LH00HLGCHL11LHV
@@ -4108,6 +4119,7 @@ ZZZZZZZZZZZGZZZZZ011001V
 100LCLGL0L101V
 
 .74179 16 ; deslocador de 4 bits com clear, carga paralela
+0000X0XGX0XX000V ; todas as entradas em 0: ponto de partida conhecido
 1000L0LGL0LH000V
 1000LCLGL1LH000V
 1010HCLGL1LH000V
@@ -4579,6 +4591,7 @@ ZZZZZZZGZ110001V
 ZZZZZZZGZ101101V
 
 .74189 16 ; RAM 16x4, 3-state, saida invertida
+0000X0XGX0X0000V ; todas as entradas em 0: ponto de partida conhecido
 0110Z0ZGZ0Z0000V
 0010H0HGH0H0000V
 0000Z0ZGZ0Z0000V
@@ -5050,6 +5063,7 @@ ZZZZZZZGZ101101V
 1000101G000LHLLV
 
 .74195 16 ; deslocador de 4 bits J-/K
+0000000G00XXXXXV ; todas as entradas em 0: ponto de partida conhecido
 1100000G01HLLLLV
 1100100G0KHLLHLV
 1000001G0KLHLLLV
@@ -5255,6 +5269,7 @@ ZZZZZZZGZ101101V
 001L1L0L0L1GK1L1L0L1L11V
 
 .74219 16 ; RAM 16x4, 3-state, saida direta
+0000X0XGX0X0000V ; todas as entradas em 0: ponto de partida conhecido
 0110Z0ZGZ0Z0000V
 0010L0LGL0L0000V
 0000Z0ZGZ0Z0000V
@@ -6349,6 +6364,7 @@ ZZZZZZZGZ101101V
 01LZ11G01LZ11V
 
 .74273 20 ; 8 flip-flops D com clear
+0X00XX00XG0X00XX00XV ; todas as entradas em 0: ponto de partida conhecido
 1L00LL00LG0L10LL00LV
 1L00LL00LGCH10LL01HV
 1L01HL00LGCH10LL01HV
@@ -6802,6 +6818,7 @@ L10L110GHH11L01V
 1000110GZZZZ111V
 
 .74289 16 ; RAM 16x4, coletor aberto, saida invertida
+0000X0XGX0X0000V ; todas as entradas em 0: ponto de partida conhecido
 0110Z0ZGZ0Z0000V
 0010Z0ZGZ0Z0000V
 0000X0XGX0X0000V
@@ -7211,6 +7228,7 @@ XXXLHXGLL0000V
 010ZZZZL0G1KZZZZL11V
 
 .74319 16 ; RAM 16x4, coletor aberto, saida direta
+0000X0XGX0X0000V ; todas as entradas em 0: ponto de partida conhecido
 0110Z0ZGZ0Z0000V
 0010L0LGL0L0000V
 0000X0XGX0X0000V
@@ -7421,6 +7439,7 @@ XXXLHXGLL0000V
 1100X1XGX1X0101V
 
 .74323 20 ; deslocador universal de 8 bits, 3-state, clear sincrono
+000XXXXX0G00XXXXX00V ; todas as entradas em 0: ponto de partida conhecido
 000LLLLL0G01LLLLL00V
 000LLLLL0G0KLLLLL00V
 000LLLLL1G01LLLLL00V
